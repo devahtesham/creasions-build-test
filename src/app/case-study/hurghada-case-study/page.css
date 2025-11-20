@@ -1,0 +1,735 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    overflow-x: clip;
+     font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6{
+     font-family: 'Poppins', sans-serif;
+}
+
+main.baituti-case-study {
+    background: #000 !important;
+}
+
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
+    }
+}
+@media (min-width: 1800px) {
+    .container {
+        max-width: 1700px;
+    }
+}
+
+/* header, .flow-social-links{
+    display: none;
+} */
+
+.heroBanner {background-size: cover;background-position: bottom center;background-repeat: no-repeat;padding: 300px 0 400px;position: relative;z-index: 99;}
+
+
+ul {
+    position: relative;
+    z-index: 1;
+}
+
+.section04 .text.text-center ul li {
+    position: relative;
+    overflow: hidden;
+    transition: 0.5s;
+    cursor:pointer;
+}
+
+.section04 .text.text-center ul li span{
+    position: relative;
+    z-index: 1;
+}
+
+.section04 .text.text-center ul li:hover {
+    color: #fff;
+    transition: 0.5s;
+}
+
+.section04 .text.text-center ul li::before {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #f16b3d;
+    transition: .5s;
+    z-index: 0;
+}
+
+.section04 .text.text-center ul li:hover::before {
+    top: 0;
+    transition: 0.5s;
+}
+
+
+
+section.heroBanner .imgBox img {
+    margin-bottom: -600px;
+    width: 100%;
+    max-width: 450px;
+    height: 950px;
+    object-fit: contain;
+    /* margin-top: 260px; */
+}
+
+.text h1 {
+    color: #fff;
+    margin: 0;
+    font-size: 99px;
+    line-height: 90px;
+    font-weight: 600;
+}
+
+.text h6{
+    color: #fff;
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: 700;
+}
+
+section.heroBanner .imgBox {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+img.bannerLogo {
+    margin: 0 !important;
+    height: fit-content !important;
+    width: fit-content !important;
+    max-width: 100%;
+    position: absolute;
+    top: -130px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.bannerstartvector {
+    position: absolute;
+    top: -180px;
+    right: 15%;
+}
+
+.section02 .freeElementBox a {
+position: absolute;
+    top: -200px;
+    background: #eb9923;
+    color: #fff;
+    font-size: 21px;
+    padding: 10px;
+    border-radius: 9px;
+    padding-right: 100px;
+    left: 50%;
+    padding-top: 7px;
+    animation: smoothWidthShrink 2.3s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  will-change: transform;
+  transform-origin: center;
+}
+
+@keyframes smoothWidthShrink {
+  0%, 100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.85);
+  }
+}
+
+.section02 {
+    position: relative;
+    padding-bottom: 60px;
+}
+
+.section02 .freeElementBox img {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.section02 .freeElementBox img:nth-child(2) {
+    top: -250px;
+    left: 37%;
+}
+
+.section02 .freeElementBox img:nth-child(3) {
+    right: 50px;
+    left: auto;
+    top: 10%;
+}
+
+.section02 .col-lg-12 .text {
+    max-width: 55%;
+    padding-bottom: 89px;
+}
+
+.text h2 {
+    color: #f16b3d;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 56px;
+    position: relative;
+}
+
+.text h2 img {
+    position: absolute;
+    left: -45px;
+    z-index: 0;
+    bottom: -10px;
+     animation: leftRightMove 5s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  will-change: transform;
+}
+
+@keyframes leftRightMove {
+  0% {
+    transform: translatey(0);
+  }
+  50% {
+    transform: translatey(50px);
+  }
+  100% {
+    transform: translatey(0);
+  }
+}
+
+.text h2 span {
+    position: relative;
+    z-index: 1;
+}
+
+.text ul li {
+    color: #393939;
+    font-size: 20px;
+    line-height: 40px;
+}
+
+.text ul {
+    margin-top: 30px;
+}
+
+.section02 .col-lg-6 .text h2 img {
+    left: auto;
+    right: -50px;
+}
+
+.text h2 {
+    width: fit-content;
+}
+
+.section02 .col-lg-6:nth-child(2) .text h2 {
+    color: #eb9923;
+}
+
+.section02 .col-lg-6:nth-child(3) .text ul, .section04 .col-lg-6:nth-child(4) .text ul {
+    list-style-image: url('/hurghada-image/check-list.png');
+}
+
+.section02 .col-lg-6:nth-child(3) .text ul li {
+    padding-left: 20px;
+}
+
+
+.section03 .col-lg-12 {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 75px 60px;
+     animation: bgMove 6s ease-in-out infinite;
+  will-change: background-position;
+}
+@keyframes bgMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.section03 .text h2 {
+    color: #fff;
+    margin-bottom: 50px;
+}
+
+.section03 table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.section03 table , .section03 table th, .section03 table td {
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 18px 30px;
+    font-size: 20px;
+    line-height: 20px;
+}
+
+.section03 table th {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 30px;
+}
+
+
+.section04 {
+    padding: 10px 0 50px;
+}
+
+.section04 .imgBox {
+    position: relative;
+}
+
+.section04 .imgBox img:nth-child(1) {
+    position: absolute;
+    left: -100px;
+    top: 5%;
+}
+
+.section04 .text h2 {
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.section04 .text ul li {
+    padding: 0;
+    border-radius: 30px;
+    background: #d5d7d7;
+    padding: 22px;
+    color: #383838;
+    font-size: 20px;
+    line-height: 20px;
+    transition: 0.3s;
+}
+
+p {
+    z-index: 1;
+    position: relative;
+}
+
+.section04 .text ul {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section04 .imgBox img:nth-child(2) {
+    max-width: 100%;
+    width: 100%;
+    height: fit-content;
+    object-fit: contain;
+  animation: smoothBounce 2.5s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  will-change: transform;
+}
+
+@keyframes smoothBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.section04 .col-lg-6 .text ul li {
+    background: transparent;
+    text-align: left;
+    padding: 0;
+    line-height: 35px;
+}
+
+.section04 .col-lg-6 .text ul {
+    display: block;
+    list-style: unset;
+    padding-left: 30px;
+    margin: 0;
+}
+
+.section04 .col-lg-6:nth-child(4) .text ul li {
+    padding-left: 15px;
+}
+
+.section04 .col-lg-6 .text h2 {
+    margin-bottom: 40px;
+    margin-top: 50px;
+}
+
+.section04 .col-lg-6:nth-child(4) .text h2 {
+    color: #eb9923;
+}
+
+
+.GalleryImageBox {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: repeat(2, 1fr);
+grid-column-gap: 0px;
+grid-row-gap: 0px;
+}
+
+.GalleryImageBox {gap: 30px;}
+
+.GalleryImageBox img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.GalleryImageBox img:nth-child(1) { grid-area: 1 / 1 / 2 / 2; }
+.GalleryImageBox img:nth-child(2) { grid-area: 1 / 2 / 2 / 4; }
+.GalleryImageBox img:nth-child(3) { grid-area: 1 / 4 / 3 / 5; }
+.GalleryImageBox img:nth-child(4) { grid-area: 2 / 1 / 3 / 3; }
+.GalleryImageBox img:nth-child(5) { grid-area: 2 / 3 / 3 / 4; }
+
+.testiMonialSlider {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 1000px;
+    color: #fff;
+    padding: 89px 215px;
+    margin-top: 70px;
+    text-align: center;
+}
+
+.testiMonialSlider h2 {
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 56px;
+    margin-bottom: 30px;
+}
+
+.TestiSLiderSingle p {
+    color: #fff;
+    text-align: center;
+    font-size: 20px;
+    line-height: 35px;
+    margin:0;
+}
+
+.TestiSLiderSingle p img {
+    display: inline-block;
+    margin:0 10px;
+    margin-top:10px;
+}
+
+.TestiSLiderSingle p img:nth-child(1){
+    transform:rotate(180deg);
+    margin-top:-20px;
+}
+
+@media only screen and (max-width: 1800px) {
+    .section02 .freeElementBox a {
+    left: 46%;
+}
+
+.text h2 {
+    font-size: 45px;
+}
+
+.section04 .text h2 {
+    margin-bottom: 40px;
+}
+}
+@media only screen and (max-width: 1600px) {
+    .text ul li {
+    font-size: 18px;
+    line-height: 35px;
+}
+
+.section03 .text h2 {
+    margin-bottom: 20px;
+}
+
+.section03 .col-lg-12 {
+    padding: 35px 50px;
+}
+
+.section04 .text ul li {
+    padding: 15px;
+    font-size: 18px;
+    line-height: 18px;
+}
+
+.section04 .text ul {
+    gap: 20px;
+}
+
+.section04 .col-lg-6 {
+    height: -webkit-fill-available;
+}
+
+.testiMonialSlider {
+    margin-top: 50px;
+    padding: 60px 100px;
+}
+
+.testiMonialSlider h2 {
+    font-size: 40px;
+    line-height: 45px;
+    margin-bottom: 10px;
+}
+}
+@media only screen and (max-width: 1400px) {
+    .text h6 {
+    font-size: 40px;
+}
+
+.text h1 {
+    font-size: 75px;
+    line-height: 80px;
+}
+
+section.heroBanner .imgBox img {
+    height: 700px;
+}
+
+.text ul li {
+    font-size: 16px;
+    line-height: 25px;
+}
+
+.text h2 {
+    font-size: 35px;
+    line-height: 40px;
+}
+}
+@media only screen and (max-width: 1199px) {
+    .section02 .freeElementBox img:nth-child(2) {
+    left: 24%;
+}
+
+.section02 .freeElementBox a {
+    left: 40%;
+}
+
+.section03 table, .section03 table th, .section03 table td {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+.section03 table th {
+    font-size: 20px;
+}
+
+.text h2 {
+    font-size: 30px;
+    z-index: 11;
+}
+
+.section04 .text ul li {
+    font-size: 15px;
+}
+
+.section04 .col-lg-6 .text ul li {
+    line-height: 22px;
+}
+
+.GalleryImageBox {
+    gap: 20px;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: 1fr;
+}
+
+.GalleryImageBox img:nth-child(1),.GalleryImageBox img:nth-child(2), .GalleryImageBox img:nth-child(3), .GalleryImageBox img:nth-child(4), .GalleryImageBox img:nth-child(5) {
+    grid-area: unset;
+    height: max-content;
+    width: 100%;
+    object-fit: contain;
+}
+
+.testiMonialSlider {
+    padding: 30px 40px;
+}
+
+.TestiSLiderSingle p {
+    font-size: 17px;
+    line-height: 30px;
+}
+}
+@media only screen and (max-width: 991px) {
+    .heroBanner {
+    margin-top: 70px;
+        padding-top: 100px;
+}
+
+.heroBanner .text {
+    align-items: center;
+    text-align: center;
+    gap: 70px;
+}
+
+section.heroBanner .imgBox {
+    padding-top: 50px;
+}
+
+.text h2 img {
+    z-index: 0;
+}
+
+img.bannerLogo {
+    position: relative;
+    top: unset;
+    left: unset;
+    margin: auto;
+    display: block;
+    width: min-content !important;
+    max-width: min-content !important;
+    transform: unset;
+}
+
+section.heroBanner .imgBox img {
+    margin: 50px;
+    margin-bottom: -400px;
+}
+
+.section02 .freeElementBox a {
+    position: relative;
+    left: unset;
+    top: unset;
+    margin: auto;
+    display: flex;
+    max-width: fit-content;
+    padding: 5px 30px;
+    margin-top: -70px;
+}
+
+.section02 {margin-top: 100px;}
+
+.section02 .col-lg-12 .text {
+    max-width: 100%;
+    margin-top: 90px;
+    z-index: 1111;
+    position: relative;
+    margin-bottom: 70px;
+    padding: 0;
+}
+
+.text {
+    text-align: center;
+}
+
+.text h2 {margin: auto;margin-bottom: 30px;}
+
+.text h2 img {
+    max-width: 80px;
+    height: fit-content;
+}
+
+.text ul {
+    list-style: none;
+}
+
+.section02 .col-lg-6:nth-child(3) .text ul, .section04 .col-lg-6:nth-child(4) .text ul {
+    list-style-image: none;
+}
+
+.section02 .col-lg-6:nth-child(3) .text {
+    margin-top: 30px;
+}
+
+.section04 .text h2 {
+    margin-top: 30px;
+    margin-bottom: 0px;
+}
+
+.section04 .col-lg-6 .text ul li {
+    text-align: center;
+}
+
+.section04 .col-lg-6 .text ul {
+    list-style: none;
+}
+
+.TestiSLiderSingle p {
+    font-size: 15px;
+    line-height: 24px;
+}
+
+.testiMonialSlider h2 {
+    font-size: 30px;
+    line-height: 35px;
+}
+
+.section05 {
+    padding-bottom: 50px;
+}
+}
+@media only screen and (max-width: 767px) {
+    .heroBanner .text img {
+    max-width: 150px;
+    height: fit-content;
+}
+
+.text h6 {
+    font-size: 30px;
+}
+
+
+section.heroBanner .imgBox img {
+    margin: 0;
+    margin-bottom: -400px;
+}
+
+.text h1 {
+    font-size: 45px;
+    line-height: 55px;
+}
+
+.text ul {
+    padding: 0;
+}
+
+.section03 .col-lg-12 {
+    padding: 35px 20px;
+}
+
+.section03 table, .section03 table th, .section03 table td {
+    padding: 10px;
+    font-size: 14px;
+}
+
+.section03 table th {
+    font-size: 19px;
+}
+
+.section04 .col-lg-6 .text ul {
+    padding: 0;
+}
+
+.section04 .col-lg-6:nth-child(4) .text ul li {
+    padding: 0;
+}
+
+.text ul li {
+    line-height: 25px !important;
+    margin-bottom: 10px;
+}
+
+.section04 .col-lg-6 .text h2 {
+    margin: 20px 0;
+}
+
+.testiMonialSlider {
+    border-radius: 20px;
+    padding: 25px 20px;
+}
+
+.testiMonialSlider h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+}

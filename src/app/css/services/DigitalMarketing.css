@@ -1,0 +1,2118 @@
+body {
+  overflow-x: clip;
+  background-color: #040208;
+  scroll-behavior: smooth;
+}
+
+@media (min-width: 1500px) {
+    .container{
+        max-width: 1400px;
+    }
+}
+
+.digital-marketing .inner-title {
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+}
+
+.bggradient {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.digital-marketing .inner-title {
+    padding: 180px 0 100px;
+}
+
+.digital-marketing .mission-sec .box-2 h4 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.digital-marketing .inner-title .heading h1 {
+  color: #fff;
+     font-size: 95px;
+    font-weight: 700;
+    line-height: 105px;
+}
+
+.digital-marketing .inner-title .heading p {
+  color: #fff;
+  font-size: 25px;
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+.digital-marketing .inner-title .heading p a{
+  color: #fff;
+}
+
+/* Section 1 */
+
+.digital-marketing .digital-sec-1 .row {
+  margin: 0;
+}
+
+.digital-marketing .digital-sec-1 .col-lg-3 {
+  padding: 0;
+}
+
+.digital-marketing .digital-sec-1 .box {
+  overflow: hidden;
+  position: relative;
+}
+
+.digital-marketing .digital-sec-1 .box img {
+  width: 100%;
+  transition: 0.5s;
+  filter: grayscale(100%);
+}
+.digital-marketing .digital-sec-1 .box:hover img {
+  filter: grayscale(0%);
+}
+.digital-marketing .digital-sec-1 .box:hover:after {
+  content: "";
+  position: absolute;
+  box-shadow: 0px 0px 230px 170px #000000d1;
+  /* background: #00000080 !important; */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 0px;
+}
+
+.digital-marketing .digital-sec-1 .box .text {
+  position: absolute;
+  z-index: 99;
+  transition: 0.5s;
+  bottom: -250px;
+  padding: 0 30px;
+  min-height: 320px;
+}
+
+.digital-marketing .digital-sec-1 .box .text h4 {
+  font-size: 26px;
+  font-weight: bold;
+  background: linear-gradient(270deg, #9d77ff 0%, #c4c2ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.digital-marketing .digital-sec-1 .box .text p {
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.digital-marketing .digital-sec-1 .box:hover .text {
+  bottom: -20px;
+}
+
+.digital-marketing .digital-sec-1 .box:hover .text p {
+  opacity: 1;
+  color: #ffffffa6;
+  font-size: 16px;
+  line-height: 1.7em;
+}
+
+/* Section 2 */
+.digital-marketing .web-sec-2 .text span {
+  color: #fff;
+  display: block;
+  margin-top: -24px;
+}
+
+.digital-marketing .sticky-sec .row {
+  position: sticky;
+  top: 0;
+}
+
+.digital-marketing .web-sec-2 {
+  padding: 5% 0 5%;
+}
+
+.digital-marketing .web-sec-2 .text h4 {
+  font-size: 40px;
+  font-weight: bold;
+  background: linear-gradient(270deg, #9d77ff 0%, #c4c2ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+section.dropsection {
+    padding-top: 100px;
+}
+.dropsection .imgfalldrop {
+    width: 100%;
+    height: fit-content;
+}
+
+.digital-marketing .web-sec-2 .text p {
+color: #FFFFFF;
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 300;
+    letter-spacing: 0.1px;
+    margin-bottom: 0;
+    margin-top: 20px;
+}
+
+.digital-marketing .web-sec-2 .row {
+  border-bottom: 1px solid #ffffff75;
+  padding: 40px 0;
+}
+.digital-marketing .web-sec-2 .video-box video {
+  width: 100%;
+  transform: scale(1, 1) !important;
+}
+.digital-marketing .web-sec-2 .text.box-2 h2 {
+  font-size: 30px;
+}
+
+.digital-marketing .row {
+  flex-direction: row;
+}
+
+.digital-marketing .reverse-digital {
+  flex-direction: row-reverse;
+}
+
+.digital-marketing .web-sec-2 .row:last-child {
+  border: 0;
+}
+
+/* Section 3 */
+.digital-marketing section#services_provide {
+  background: #000;
+}
+
+.digital-marketing section#services_provide {
+  background: #000;
+}
+
+.digital-marketing .brading-sec-5 {
+  padding: 120px 0;
+  background-image: url(/tab-btn.webp) !important;
+  background-position: bottom center;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+.digital-marketing .home-sec-service {
+  overflow: hidden;
+  padding: 100px 0;
+  background-image: url(/Services-We-Provide-bg-1-1.webp) !important;
+  background-size: 100% 100%;
+  background-position: top center;
+  position: relative;
+  transition: 0.5s;
+  background-size: 356.867%;
+  top: -385.3%;
+}
+
+.digital-marketing #services_provide .p-0 {
+  padding: 0 !important;
+}
+
+.digital-marketing #services_provide .border-0 {
+  border: 0 !important;
+}
+
+.digital-marketing #services_provide .text-center {
+  text-align: center !important;
+}
+
+.digital-marketing section#services_provide .text h2 {
+  text-align: center;
+}
+
+.digital-marketing #services_provide .text h2 {
+  font-size: 60px;
+  font-weight: bold;
+  letter-spacing: 1.1px;
+  background: linear-gradient(270deg, #9d77ff 0%, #c4c2ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: rgba(255, 255, 255, 0);
+  margin-bottom: 30px;
+}
+.digital-marketing #services_provide .tab-content .tab-pane h2 {
+  margin-bottom: 0;
+  font-family:'Lato', 'sans-serif';
+}
+
+.digital-marketing .home-sec-service .nav-tabs {
+  margin: 20px 0 50px;
+}
+
+.digital-marketing .brading-sec-5 .nav-tabs {
+  justify-content: normal;
+  column-gap: 0;
+  margin: 20px 0 50px;
+  row-gap: 10px;
+}
+
+.digital-marketing #services_provide .nav-tabs {
+  border: none;
+}
+
+.digital-marketing #services_provide .tab-content > .tab-pane {
+  display: none;
+}
+
+.digital-marketing .home-sec-service ul.hom {
+  padding-left: 0;
+}
+
+.digital-marketing .home-sec-service .hom li {
+  list-style: none;
+  color: #fff;
+}
+
+.digital-marketing .new-btn-style .text a,
+.digital-marketing .brand-mobile-slider .hom a {
+  min-width: fit-content;
+  margin-bottom: 15px;
+  max-width: 360px !important;
+  width: 360px;
+  line-height: 2;
+}
+
+.digital-marketing #services_provide .t-btn.t-btn-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  max-width: 250px;
+  padding: 4px 20px;
+  border-radius: 40px;
+  border: 0.8px solid rgba(47, 39, 198, 0.75);
+  -o-transition: all 0.4s ease-in-out;
+  background-size: 300% 100%;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+  background: rgba(255, 255, 255, 0.21);
+}
+
+.digital-marketing #services_provide .t-btn.t-btn-arrow:hover {
+  color: #fff;
+  text-decoration: none !important;
+  background-image: linear-gradient(
+    118deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.55),
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.55)
+  );
+  background-position: 50% 0;
+}
+
+.digital-marketing #services_provide .tab-content > .active {
+  display: block;
+}
+
+.digital-marketing .brading-sec-5 ul.nav.nav-tabs .nav-link {
+  border-radius: 30px;
+  padding: 16px 15px;
+  border: 0;
+  background-image: url(/tab-btn.webp) !important;
+  background-size: cover;
+  color: #fff;
+  background-position: center center;
+}
+
+.digital-marketing #services_provide .nav-tabs .nav-link {
+  border: 1px solid rgba(255, 255, 255, 0);
+  border: none;
+  border-top-left-radius: 0.25rem;
+  border-top-right-radius: 0.25rem;
+  color: #fff;
+  padding: 16px 15px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background-image: url(/small-tabbing-bg.png);
+  background-size: cover;
+  margin-right: 10px;
+  background-repeat: no-repeat;
+}
+
+.digital-marketing #services_provide ul.nav.nav-tabs a.nav-link.active,
+.digital-marketing #services_provide ul.nav.nav-tabs a.nav-link:hover {
+  background: linear-gradient(268deg, #2d26c8 0%, #5531af 100%) !important;
+  box-shadow: 8px 8px 16px 0 rgba(48, 39, 198, 0.5) !important;
+  background-image: linear-gradient(
+    268deg,
+    #2d26c8 0%,
+    #5531af 100%
+  ) !important;
+  cursor: pointer;
+}
+
+/* Section 4 */
+
+.digital-marketing .digital-sec-3 .img-box {
+  width: 100%;
+  padding: 8%;
+}
+
+.digital-marketing .digital-sec-3 .text p {
+  color: #100923;
+  margin-top: 10px;
+}
+
+.digital-marketing .digital-sec-3 .box-2 {
+  max-width: 100%;
+  padding: 8%;
+  margin: 0;
+}
+
+.digital-marketing .digital-sec-3 .col-lg-6 {
+  padding: 0;
+  border: 1px solid grey;
+}
+
+.digital-marketing .digital-sec-3 .row-reverse {
+  flex-direction: row-reverse;
+}
+
+.digital-marketing .digital-sec-3 .border-right-0 {
+  border-right: 0 !important;
+}
+.digital-marketing .digital-sec-3 .border-bottom-0 {
+  border-bottom: 0 !important;
+}
+
+/* Section 5 */
+.digital-marketing .digital-sec-05 {
+  padding: 180px 0;
+}
+
+section{
+  position: relative;
+  z-index: 1;
+}
+
+canvas.backgroundHover {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .imgBox {
+    width: 364px;
+    height: 224px;
+}
+
+.digital-marketing .section-06 .bulletMainBox li.active .text h2 {
+    -webkit-text-fill-color: transparent;
+    transition: 1s;
+}
+
+.digital-marketing .section-06 {
+    padding-bottom: 50px;
+    padding-top: 150px;
+}
+
+.digital-marketing .section-06 .text h2 {
+    font-size: 40px;
+    line-height: normal;
+    letter-spacing: 0;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.digital-marketing .section-06 .text p {
+    opacity: 1;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0.2px;
+    color:#fff;
+}
+
+.digital-marketing .section-06 .bulletMainBox {
+    margin-top: 80px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .text h2 {
+    -webkit-text-fill-color: #fff;
+    letter-spacing: 3px;
+    transition: 1s;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding-bottom: 100px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .text {
+    max-width: 666px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll {
+    padding-left: 80px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li::before {
+    content: "";
+    position: absolute;
+    left: -80px;
+    top: 20px;
+    background: #3A32F6;
+    height: 26px;
+    width: 26px;
+    border-radius: 100%;
+}
+
+
+.section-02 .text h4 {
+    color: #FFFFFF;
+    font-size: 40px;
+    margin-bottom: 0;
+}
+
+.section-02 .box {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.section-02 .box .text {
+    background: rgba(71, 70, 70, 0.3);
+    backdrop-filter: blur(3px);
+    padding: 0 100px;
+    border-radius: 0 33px 33px 0;
+    border: 1px solid #2B27FA;
+    max-width: 100%;
+    margin: 0;
+    height: 576px;
+    display: flex
+;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section-02 .box .text p {
+    color: #BEBEBE;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.text {}
+
+.section-02 .slider {
+    position: relative;
+}
+
+.section-02 .slider .customDotNumbers {
+    position: absolute;
+    bottom: 40px;
+    right: 174px;
+    color: #fff;
+    font-size: 20px;
+    font-family: 'Lato';
+    font-weight: 500;
+}
+
+.section-02 .slider .slide-arrow {right: auto;left: 0;bottom: 40px;top: auto;}
+
+.section-02 .slider .prev-arrow {
+    right: 110px;
+    left: auto;
+    z-index: 9;
+}
+
+.section-02 .slider .next-arrow {
+    right: 44px;
+    left: auto;
+}
+
+.section-02 .slider .slide-arrow::before {
+    content: none;
+}
+
+.section-02 .text {
+    margin-left: auto;
+    /* margin-bottom: -80px; */
+    max-width: 750px;
+}
+
+.section-02 .slider {
+    margin-top: -100px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li::after {
+    content: "";
+    position: absolute;
+    background: #3A32F6;
+    top: 20px;
+    left: -69px;
+    width: 4px;
+    height: 0%;
+    transition: 1s all;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li.active::after {
+    height: 100%;
+    transition: 1s all;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li:last-child {
+    padding-bottom: 0;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .imgBox, .digital-marketing .section-06 .bulletMainBox .bulletScroll li .imgBox img {
+    overflow: hidden;
+    transition: 1s all;
+    border-radius: 30px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .imgBox{
+  opacity: 0;
+  transition: 1s all;
+}
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li.active .imgBox{
+  opacity: 1;
+  transition: 1s all;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .imgBox:hover, .digital-marketing .section-06 .bulletMainBox .bulletScroll li .imgBox img:hover {
+    transition: 1s;
+    transform: scale(1.1);
+}
+
+section.dropsection {
+    position: relative;
+}
+
+section.dropsection::after {content: "";position: absolute;left: 0;right: 0;bottom: 0;background: linear-gradient(0deg, #040208d1 50%, transparent 100%);width: 100%;height: 100%;z-index: 0;}
+
+.digital-marketing .digital-sec-05 .text h3 {
+     font-size: 45px;
+    font-weight: 700;
+    line-height: 60px;
+    -webkit-text-fill-color: #fff;
+    text-transform: capitalize;
+}
+
+.marquee {
+    z-index: 2;
+}
+
+
+section.dropsection .container-fluid.p-0 {
+    position: relative;
+    z-index: 1;
+}
+
+.digital-marketing .text h3 {
+  font-size: 65px;
+  line-height: 0.9em;
+  background: linear-gradient(270deg, #9d77ff 0%, #c4c2ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.digital-marketing .digital-sec-05 ul.nav.nav-tabs {
+  margin-top: 40px;
+  border: none;
+  column-gap: 15px;
+}
+.digital-marketing .digital-sec-05 ul.nav.nav-tabs a.nav-link {
+  color: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background-image: url(/small-tabbing-bg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.section-02 .box img {
+    width: 530px;
+    max-width: 530px;
+    min-width: 530px;
+}
+.digital-marketing .digital-sec-05 ul.nav.nav-tabs a.nav-link.active,
+.digital-marketing .digital-sec-05 ul.nav.nav-tabs a.nav-link:hover {
+  background: linear-gradient(268deg, #2d26c8 0%, #5531af 100%) !important;
+  box-shadow: 8px 8px 16px 0px rgba(48, 39, 198, 0.5) !important;
+  background-image: linear-gradient(
+    268deg,
+    #2d26c8 0%,
+    #5531af 100%
+  ) !important;
+  cursor: pointer;
+}
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box h5 {
+  color: white;
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.digital-marketing .digital-sec-05 .main-tabbing-content {
+  margin-top: 0px;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 40px;
+  row-gap: 40px;
+  align-items: flex-end;
+}
+
+.digital-marketing .digital-sec-05 .tab-content {
+  margin-top: 25px;
+}
+
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box {
+  position: relative;
+  display: inline-flex;
+}
+
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box {
+  background-color: #fff;
+  border-radius: 10px;
+  border: 1px solid #5431b0;
+  background: #fff;
+  box-shadow: 10px 10px 15px 0 rgb(48 39 199 / 0.25);
+  width: 280px;
+  padding: 16px;
+  display: none;
+  transition: 1.5s;
+  position: absolute;
+  top: 85px;
+  left: 0;
+  z-index: 999;
+}
+
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box h6 {
+  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Lato", sans-serif;
+  background: linear-gradient(270deg, #8354ff 0%, #9591ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #fff0;
+}
+
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box p {
+  font-size: 12px;
+  color: #1e1e1e;
+  line-height: 1.3em;
+}
+
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box:hover .content-box {
+  display: block;
+  position: absolute;
+  /* bottom: -150px; */
+  left: 0;
+  z-index: 999;
+}
+
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box .align-boxes {
+  display: flex;
+  column-gap: 15px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box.two-heading h6 {
+  color: white;
+  font-size: 14px;
+  font-family: "Lato", sans-serif;
+  margin-bottom: 10px;
+}
+.digital-marketing .digital-sec-05 .main-tabbing-content .main-box.two-heading h5 {
+  margin-top: 50px;
+  margin-bottom: 5px;
+}
+
+.digital-marketing .home-sec-07 {
+  padding: 100px 0 200px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.digital-marketing .home-sec-07 .main-testi-large-box {
+  color: white;
+  z-index: 999;
+}
+.digital-marketing .home-sec-07 .main-testi-box {
+  padding: 50px 150px;
+  text-align: center;
+  margin-top: 0px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 998;
+  border-radius: 10px;
+  position: relative;
+  /* background-color: #000000b3; */
+  background-image: url(/testi-main-box-bg.png);
+  backdrop-filter: blur(2px);
+}
+.digital-marketing .home-sec-07 .main-testi-box::after {
+  content: "";
+  background-image: url(/testi-details-left.png);
+  width: 88px;
+  height: 66px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  top: 70px;
+  left: 5%;
+}
+.digital-marketing .home-sec-07 .main-testi-box::before {
+  content: "";
+  background-image: url(/testi-details-right.png);
+  width: 88px;
+  height: 66px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  top: 70px;
+  right: 5%;
+}
+
+.digital-marketing .home-sec-07 .main-testi-box h4 {
+  background: linear-gradient(270deg, #9d77ff 0%, #c4c2ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.digital-marketing .home-sec-07 .main-testi-box h5 {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lato", sans-serif;
+  margin: 10px 0 15px;
+}
+
+.digital-marketing .home-sec-07 .main-testi-box p {
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.7em;
+}
+
+.digital-marketing .home-sec-07 .main-testi-box h6 {
+  font-size: 18px;
+  font-weight: 500;
+  font-family: "Lato", sans-serif;
+  margin-top: 15px;
+}
+.digital-marketing .home-sec-07 .two-imges-testi img.testi-img-01 {
+  position: absolute;
+  bottom: 50px;
+  right: 10%;
+}
+
+.digital-marketing .home-sec-07 .two-imges-testi img.testi-img-02 {
+  position: absolute;
+  bottom: 130px;
+  left: 13%;
+}
+.digital-marketing .home-sec-07 .main-testi-nav .box img {
+  cursor: pointer;
+}
+
+.digital-marketing .home-sec-07 .slick-track {
+  padding: 5px 0 25px;
+}
+
+.digital-marketing .home-sec-07 .testi-img-01 {
+  animation: zoom 5s ease-in-out infinite;
+}
+
+.digital-marketing .home-sec-07 .rotating-img {
+  animation: rotate 7s linear infinite;
+}
+.digital-marketing .main-testi-nav .slick-slide {
+  opacity: 30%;
+}
+
+.digital-marketing .main-testi-large-box .slick-slider {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -khtml-user-select: none;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+  z-index: 9999;
+}
+.digital-marketing .main-testi-nav .slick-active.slick-center.slick-current {
+  opacity: 100% !important;
+}
+
+.digital-marketing .main-testi-nav .slick-list {
+  padding: 0 !important;
+}
+
+.digital-marketing .main-testi-nav .slick-active.slick-center.slick-current .box img {
+  box-shadow: 5px 5px 25px 0px rgba(157, 119, 255, 0.9);
+  border-radius: 10px;
+}
+
+.digital-marketing .text h2 {
+  font-size: 55px;
+  letter-spacing: 1.1px;
+  background: linear-gradient(270deg, #9d77ff 0%, #c4c2ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+@keyframes zoom {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: brightness(1.2) saturate(120%) blur(10px);
+  }
+  50% {
+    transform: scale(1.1);
+    transform: scale(1.2);
+    filter: brightness(1) saturate(100%) blur(0);
+  }
+}
+
+.floatingButtonsBox{
+  position: relative;
+  width: 100%;
+  height: 0px;
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: 400px;
+  max-width: 1934px;
+}
+
+.floatingButtonsBox .t-btn {
+    padding: 14px 24px;
+    color: #fff;
+    border-radius: 40px;
+    width: fit-content;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    background: #4A35F4;
+    backdrop-filter: blur(80px);
+    position: absolute;
+    bottom: 0;
+}
+
+.floatingButtonsBox .btnBox:nth-child(+2n) .t-btn {
+    background: #AE5FF0;
+}
+
+.floatingButtonsBox .btnBox:nth-child(+3n) .t-btn {
+    background: #5600AE;
+}
+
+.floatingButtonsBox .btnBox:nth-child(+4n) .t-btn {
+    background: #528AF9;
+}
+
+.floatingButtonsBox .btnBox:nth-child(+5n) .t-btn {
+    background: #8A1BF4;
+}
+
+.floatingButtonsBox .btnBox:nth-child(+6n) .t-btn {
+    background: #0F77BB;
+}
+
+
+.floatingButtonsBox .btnBox:nth-child(1) .t-btn {
+    right: 266px;
+    bottom: 96px;
+    transform: rotate(5deg);
+}
+
+.floatingButtonsBox .btnBox:nth-child(2) .t-btn {
+    bottom: 50px;
+    left: 100px;
+    transform: rotate(25deg);
+}
+
+.floatingButtonsBox .btnBox:nth-child(3) .t-btn {
+    bottom: 155px;
+    transform: rotate(25deg);
+}
+
+.floatingButtonsBox .btnBox:nth-child(4) .t-btn {
+    left: 375px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(5) .t-btn {
+    left: 400px;
+    bottom: 50px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(6) .t-btn {
+    bottom: 96px;
+    left: 256px;
+    transform: rotate(-4deg);
+}
+
+.floatingButtonsBox .btnBox:nth-child(7) .t-btn {
+    left: 520px;
+    bottom: 100px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(8) .t-btn {
+    left: 600px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(9) .t-btn {
+    left: 660px;
+    bottom: 50px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(10) .t-btn {
+    left: 768px;
+    transform: rotate(32deg);
+    bottom: 61px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(11) .t-btn {right: 0;bottom: 100px ;}
+
+.floatingButtonsBox .btnBox:nth-child(12) .t-btn {
+    right: 20px;
+    bottom: 50px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(13) .t-btn {
+    right: 0;
+    bottom: 0px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(14) .t-btn {
+    right: 370px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(15) .t-btn {
+    right: 164px;
+    transform: rotate(-29deg);
+    bottom: 44px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(16) .t-btn {
+    right: 724px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(17) .t-btn {
+    right: 600px;
+    bottom: 50px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(18) .t-btn {
+    right: 400px;
+    bottom: 71px;
+    transform: rotate(14deg);
+}
+
+.floatingButtonsBox .btnBox:nth-child(19) .t-btn {
+    right: 759px;
+    bottom: 83px;
+    transform: rotate(-15deg);
+}
+
+.floatingButtonsBox .btnBox:nth-child(20) .t-btn {
+    left: 0;
+}
+
+@keyframes jumble {
+      0%   { transform: translate(0, 0); }
+      20%  { transform: translate(-2px, 1px); }
+      40%  { transform: translate(2px, -1px); }
+      60%  { transform: translate(-1px, 2px); }
+      80%  { transform: translate(1px, -2px); }
+      100% { transform: translate(0, 0); }
+    }
+    .floatingButtonsBox:hover .btnBox:not(:hover) {
+      animation: jumble 0.5s ease-in-out infinite;
+    }
+    .floatingButtonsBox .btnBox:hover {
+      /* transform: scale(1.1); */
+      background-color: inherit;
+      animation: none;
+    }
+
+@media only screen and (max-width: 1900px){
+    .floatingButtonsBox {
+    max-width: 1900px;
+    margin-right: auto;
+    margin-left: auto;
+}
+  .floatingButtonsBox .btnBox:nth-child(10) .t-btn {
+    left: 720px;
+    transform: rotate(21deg);
+    bottom: 92px;
+}
+.floatingButtonsBox .btnBox:nth-child(19) .t-btn{
+    right: 719px;
+    bottom: 109px;
+    transform: rotate(9deg);
+}
+}
+@media only screen and (max-width: 1800px){
+    .floatingButtonsBox {
+    max-width: 1800px;
+    margin-right: auto;
+    margin-left: auto;
+}
+  .floatingButtonsBox .btnBox:nth-child(15) .t-btn {
+    right: 149px;
+    transform: rotate(-45deg);
+    bottom: 55px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(14) .t-btn {
+    right: 338px;
+}
+.floatingButtonsBox .btnBox:nth-child(16) .t-btn {
+    right: 695px;
+}
+
+    .floatingButtonsBox .btnBox:nth-child(19) .t-btn {
+        right: 700px;
+        bottom: 99px;
+        transform: rotate(0deg);
+    }
+        .floatingButtonsBox .btnBox:nth-child(10) .t-btn {
+        left: 691px;
+        transform: rotate(-25deg);
+        bottom: 147px;
+    }
+}
+@media only screen and (max-width: 1700px){
+    .floatingButtonsBox {
+    max-width: 1700px;
+    margin-right: auto;
+    margin-left: auto;
+}
+  .floatingButtonsBox {
+    margin-top: 300px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(8) .t-btn {
+    left: 539px;
+}
+    .floatingButtonsBox .btnBox:nth-child(15) .t-btn {
+        right: 118px;
+        transform: rotate(-60deg);
+        bottom: 68px;
+    }
+    .floatingButtonsBox .btnBox:nth-child(14) .t-btn {
+        right: 290px;
+    }
+        .floatingButtonsBox .btnBox:nth-child(16) .t-btn {
+        right: 655px;
+    }
+    .floatingButtonsBox .btnBox:nth-child( .t-btn1)
+ {
+    right: 250px;
+    bottom: 97px;
+    transform: rotate(20deg);
+}
+.floatingButtonsBox .btnBox:nth-child(18) .t-btn {
+    right: 330px;
+    bottom: 71px;
+    transform: rotate(14deg);
+}
+.floatingButtonsBox .btnBox:nth-child(17) .t-btn {
+    right: 530px;
+    bottom: 50px;
+}
+    .floatingButtonsBox .btnBox:nth-child(19) .t-btn {
+        right: 597px;
+        bottom: 99px;
+        transform: rotate(0deg);
+    }
+}
+@media only screen and (max-width: 1600px){
+  .floatingButtonsBox {
+    max-width: 1400px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+    .floatingButtonsBox .btnBox:nth-child(8) .t-btn {
+        left: 550px;
+        bottom: 149px;
+    }
+        .floatingButtonsBox .btnBox:nth-child(19) .t-btn {
+        right: 206px;
+        bottom: 156px;
+        transform: rotate(0deg);
+    }
+    .floatingButtonsBox .btnBox:nth-child(10) .t-btn
+ {
+        left: 744px;
+        transform: rotate(-31deg);
+        bottom: 157px;
+    }
+
+    .floatingButtonsBox .btnBox:nth-child(1) .t-btn
+ {
+    right: 238px;
+    bottom: 106px;
+    transform: rotate(5deg);
+}
+}
+@media only screen and (max-width: 1440px){
+  .floatingButtonsBox {
+    max-width: 1200px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(17) .t-btn {
+    right: auto;
+    left: 240px;
+    bottom: 147px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(18) .t-btn {
+    bottom: 198px;
+    transform: rotate(6deg);
+    right: 335px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(8) .t-btn {
+    left: 530px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(19) .t-btn {
+    right: 22px;
+    transform: rotate(17deg);
+    bottom: 170px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(1) .t-btn {
+    right: auto;
+    left: -22px;
+    transform: rotate(47deg);
+    bottom: 100px;
+}
+}
+@media only screen and (max-width: 1199px){
+  .floatingButtonsBox {
+    margin-top: 400px;
+    max-width: 1026px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(16) .t-btn {
+    bottom: 197px;
+    right: auto;
+    left: 137px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(4) .t-btn {
+    bottom: 193px;
+    transform: rotate(45deg);
+    left: 366px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(18) .t-btn {
+    transform: rotate(0deg);
+    right: 314px;
+    bottom: 198px;
+}
+
+.floatingButtonsBox .btnBox:nth-child(10) .t-btn {
+    left: auto;
+    right: 45px;
+    bottom: 241px;
+    transform: rotate(-22deg);
+}
+
+.floatingButtonsBox .btnBox:nth-child(9) .t-btn {
+    left: 209px;
+    bottom: 233px;
+    transform: rotate(29deg);
+}
+}
+@media only screen and (max-width: 1024px){
+  .floatingButtonsBox .t-btn {
+    position: relative;
+    transform: unset !important;
+    left: unset !important;
+    right: unset !important;
+    bottom: unset !important;
+    top: unset !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    font-size: 13px;
+}
+
+.floatingButtonsBox {
+    margin: 0;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    justify-items: center;
+    padding: 50px 15px;
+}
+
+.floatingButtonsBox .btnBox {
+    width: 100%;
+}
+}
+@media only screen and (max-width: 991px){
+  .floatingButtonsBox {
+    grid-template-columns: 1fr 1fr;
+}
+}
+@media only screen and (max-width: 767px){
+  section.dropsection {
+    padding-top: 0 !important;
+}
+
+section.dropsection .text h2 {
+    font-size: 30px;
+}
+}
+@media only screen and (max-width: 575px){
+    .floatingButtonsBox {
+    grid-template-columns: 1fr;
+}
+    section.dropsection .text h2 {
+        font-size: 25px;
+    }
+
+    .floatingButtonsBox {
+    height: 500px;
+    overflow-x: hidden;
+    padding: 0 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.floatingButtonsBox .t-btn {
+    padding: 15px;
+}
+
+.floatingButtonsBox::-webkit-scrollbar {
+  width: 5px;
+}
+}
+
+@media only screen and (max-width: 1600px) {
+  .digital-marketing .digital-marketing-sec-4 a.t-btn.t-btn-arrow-contact.t-btn-arrow {
+    max-width: 310px !important;
+  }
+
+  .digital-marketing .digital-sec-05 .box img {
+    max-width: 65px;
+    object-fit: contain;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box:hover .content-box {
+    display: block;
+    position: absolute;
+    left: -30px;
+    z-index: 999;
+  }
+
+  .section-02 .text {
+    max-width: 700px;
+}
+}
+@media only screen and (max-width: 1440px) {
+  section.dropsection h2 {
+    margin: 0 !important;
+}
+
+.section-02 .text {
+        max-width: 550px;
+    }
+
+    .section-02 .box img {
+    width: 450px;
+    max-width: 450px;
+    min-width: 450px;
+}
+
+.section-02 .box .text {
+    padding: 0 40px;
+    height: 500px;
+}
+
+.section-02 .slider {
+    margin-top: -60px;
+}
+
+.section-02 .text {
+    max-width: 600px;
+}
+}
+@media only screen and (max-width: 1199px) {
+    section.dropsection {
+    padding-top: 50px;
+}
+  .digital-marketing .web-sec-2 .row {
+    padding: 30px 0;
+  }
+  .digital-marketing .web-sec-2 .text h4 {
+    font-size: 30px;
+  }
+  .digital-marketing .digital-sec-3 .col-lg-6 {
+    border: 0px solid grey;
+  }
+  .digital-marketing .digital-sec-3 .box-2 {
+    max-width: 100%;
+    padding: 5% 20px;
+    margin: 0;
+  }
+
+  .digital-marketing .digital-marketing-sec-4 a.t-btn.t-btn-arrow-contact.t-btn-arrow {
+    max-width: 280px !important;
+  }
+
+  .digital-marketing .digital-sec-05 .main-tabbing-content {
+    padding-right: 150px;
+  }
+  .digital-marketing .digital-sec-05 .t-btn.t-btn-arrow {
+    font-size: 14px;
+  }
+  .digital-marketing .digital-sec-05 {
+    padding: 60px 0 0;
+  }
+
+  header .header-nav ul li a {
+    font-size: 15px;
+}
+
+.digital-marketing .inner-title .heading h1 {
+    font-size: 70px;
+    line-height: 80px;
+}
+
+.digital-marketing .inner-title .heading p {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li::before {
+    left: -50px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li::after {
+    left: -39px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .text {
+    max-width: 500px;
+}
+
+.digital-marketing .section-06 .text h2 {
+    font-size: 30px;
+}
+.section-02 .box .text p {
+    font-size: 15px;
+    line-height: 20px;
+}
+
+.section-02 .text h4 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-02 .text {
+    max-width: 440px;
+    margin-bottom: -20px;
+}
+
+section.section-02 {
+    padding-top: 70px;
+}
+}
+
+@media only screen and (max-width: 1024px) {
+  .digital-marketing .inner-title {
+    min-height: 500px;
+  }
+  .digital-marketing .web-sec-2 .row {
+    padding: 10px 0 30px;
+  }
+  .digital-marketing .web-sec-2 {
+    padding: 3% 0;
+  }
+  .digital-marketing .digital-sec-05 .text h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  .digital-marketing .digital-sec-05 .t-btn.t-btn-arrow {
+    font-size: 13px;
+  }
+  .digital-marketing .digital-sec-05 .nav-tabs .nav-link {
+    font-size: 11px;
+    padding: 13px 10px;
+  }
+  .digital-marketing .digital-sec-05 {
+    padding: 40px 0 0;
+  }
+  .digital-marketing .digital-sec-05 .main-box {
+    max-width: 100%;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .align-boxes {
+    display: flex;
+    column-gap: 10px;
+    row-gap: 10px;
+    flex-wrap: wrap;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box h5 {
+    color: #fff;
+    font-family: Lato, sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .digital-marketing .digital-sec-05 .text h3 {
+    font-size: 34px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content {
+    padding-right: 170px;
+  }
+
+  .digital-marketing .home-sec-07 .slick-slide img {
+    max-width: 65px;
+    object-fit: contain;
+    height: auto;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-01 {
+    bottom: 60px;
+    max-width: 270px;
+    object-fit: contain;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-02 {
+    position: absolute;
+    bottom: 130px;
+    left: 13%;
+  }
+  .digital-marketing .home-sec-07 {
+    padding: 70px 0 100px;
+  }
+  .digital-marketing .home-sec-07 .slick-slide img {
+    max-width: 65px;
+    object-fit: contain;
+    height: auto;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-01 {
+    bottom: 60px;
+    max-width: 270px;
+    object-fit: contain;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-02 {
+    position: absolute;
+    bottom: 130px;
+    left: 13%;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-01,
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-02 {
+    display: none;
+  }
+  .digital-marketing .home-sec-07 .text h2 {
+    font-size: 40px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box::after,
+  .digital-marketing .home-sec-07 .main-testi-box::before {
+    width: 48px;
+    height: 36px;
+  }
+}
+
+@media only screen and (max-width: 991px) {
+  .digital-marketing .web-sec-2 .text h4 br {
+    display: none;
+  }
+  .digital-marketing .digital-marketing-sec-4 .hom a,
+  .digital-marketing .new-btn-style .text a {
+    max-width: 340px !important;
+    width: 340px;
+  }
+  .digital-marketing .text.box-2 {
+    padding: 30px 20px;
+  }
+  .digital-marketing .web-sec-2 .text h4 {
+    text-align: center;
+    font-size: 25px;
+  }
+  .digital-marketing section#services_provide .text h2 {
+    text-align: center;
+  }
+  .digital-marketing .text.box-2 {
+    padding: 10px 25px 30px;
+    text-align: center;
+  }
+
+  .digital-marketing .digital-sec-3 .img-box {
+    padding: 3%;
+  }
+  .digital-marketing .inner-title .heading h1 {
+    font-size: 38px;
+  }
+  .digital-marketing .inner-title .heading p {
+    font-size: 15px;
+  }
+  .digital-marketing .inner-title {
+    min-height: 450px;
+  }
+  .digital-marketing .digital-marketing-sec-4 {
+    display: none;
+  }
+  .digital-marketing .text.box-2 {
+    text-align: center;
+  }
+
+  .digital-marketing .digital-sec-05 {
+    padding: 40px 0 0;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content {
+    padding-right: 160px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box h5 {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+
+  .digital-marketing .digital-sec-05 .text h3 {
+    font-size: 26px;
+  }
+  .digital-marketing .digital-sec-05 .box img {
+    max-width: 55px;
+    object-fit: contain;
+  }
+  .digital-marketing .digital-sec-05 .text h2 {
+    text-align: center;
+  }
+  .digital-marketing .digital-sec-05 .box img {
+    max-width: 55px;
+    object-fit: contain;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .align-boxes {
+    display: flex;
+    column-gap: 10px;
+    row-gap: 10px;
+    flex-direction: row;
+    padding-right: 0px !important;
+    flex-wrap: wrap;
+  }
+  .digital-marketing .digital-sec-05 .text h2 {
+    text-align: center;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content {
+    row-gap: 20px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content {
+    padding-right: 90px;
+  }
+
+  .digital-marketing .home-sec-07 .slick-slide img {
+    max-width: 45px;
+    object-fit: contain;
+    height: auto;
+    border-radius: 0px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box {
+    padding: 20px 30px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box p {
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5em;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-01 {
+    bottom: 0px;
+    max-width: 200px;
+    object-fit: contain;
+  }
+
+  .digital-marketing .two-imges-testi {
+    bottom: 60px;
+    max-width: 60px;
+    object-fit: contain;
+  }
+
+  .digital-marketing img.testi-img-02.rotating-img {
+    bottom: 60px;
+    max-width: 100px;
+    object-fit: contain;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-02 {
+    position: absolute;
+    bottom: 50px;
+    left: 13%;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box h6 {
+    font-size: 13px;
+    margin-top: 5px;
+  }
+  .digital-marketing .home-sec-07 {
+    padding: 40px 0 40px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box:after,
+  .digital-marketing .home-sec-07 .main-testi-box:before {
+    width: 38px;
+    height: 36px;
+    top: 60px;
+  }
+  .digital-marketing .home-sec-07 .text h2 {
+    font-size: 28px;
+  }
+  canvas.backgroundHover {
+    display: none;
+}
+br{
+  display: none;
+}
+
+.digital-marketing .inner-title .heading h1 {
+    line-height: 50px;
+}
+
+.digital-marketing .inner-title {
+    min-height: 0;
+    padding-bottom: 40px;
+}
+
+.digital-marketing .section-06 {
+    padding-top: 70px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll {
+    padding-left: 0;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li::before, .digital-marketing .section-06 .bulletMainBox .bulletScroll li::after {
+    content: none;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li {
+    flex-direction: column;
+    text-align: center;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .text {
+    max-width: 100%;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .imgBox {
+    max-width: 100%;
+    width: 100%;
+    height: fit-content;
+    margin-top: 20px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li .imgBox img {
+    width: 100%;
+    height: fit-content;
+}
+
+.digital-marketing .digital-sec-05 .text h3 {
+    line-height: 35px;
+    margin-bottom: 40px;
+}
+
+.section-02 .box img {
+    min-width: 300px;
+}
+
+.section-02 .slider {
+    margin: 0;
+}
+
+.section-02 .text {
+    max-width: 100%;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 30px;
+}
+
+.section-02 .box .text {
+    height: fit-content;
+    padding: 40px;
+}
+}
+@media only screen and (max-width: 767px) {
+  .digital-marketing .web-sec-2 .text h4 {
+    text-align: center;
+    font-size: 20px;
+  }
+  .digital-marketing .web-sec-2 .text p {
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+  }
+
+  .digital-marketing .digital-marketing-sec-4 {
+    display: none;
+  }
+
+  .digital-marketing .web-sec-2 .row {
+    padding: 40px 0 20px;
+  }
+  .digital-marketing .web-sec-2 .row {
+    padding: 20px 0 20px;
+  }
+
+  .digital-marketing .digital-sec-3 .img-box img {
+    max-width: 100%;
+    height: auto;
+  }
+  .digital-marketing .inner-title .heading h1 {
+    font-size: 28px;
+  }
+  .digital-marketing .inner-title {
+    text-align: center;
+  }
+  .digital-marketing .inner-title {
+    min-height: 400px;
+  }
+  .digital-marketing .inner-title .heading p {
+    font-size: 13px;
+  }
+  .digital-marketing .web-sec-2 .row {
+    padding: 20px 0 20px;
+  }
+  .digital-marketing .digital-sec-1 .box .text h4 {
+    font-size: 22px;
+  }
+  .digital-marketing .text.box-2 {
+    padding: 10px 5px 30px;
+  }
+
+  .digital-marketing .digital-sec-05 .text h2 {
+    text-align: center;
+    font-size: 28px;
+  }
+  .digital-marketing .digital-sec-05 .text h3 {
+    font-size: 26px;
+  }
+  .digital-marketing .digital-sec-05 .box img {
+    max-width: 55px;
+    object-fit: contain;
+  }
+  .digital-marketing .digital-sec-05 .main-box {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content {
+    padding-right: 120px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box h6 {
+    font-size: 13px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box {
+    width: 220px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box p {
+    margin-bottom: 0;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box:hover .content-box {
+    display: block;
+    position: absolute;
+    left: -5px;
+    z-index: 999;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .align-boxes {
+    display: flex;
+    column-gap: 10px;
+    row-gap: 10px;
+    flex-direction: row;
+  }
+
+  .digital-marketing .home-sec-07 .main-testi-box h4 {
+    font-size: 22px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box {
+    padding: 20px 30px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box p {
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5em;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box:after,
+  .digital-marketing .home-sec-07 .main-testi-box:before {
+    width: 38px;
+    height: 46px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box h5 {
+    font-size: 14px;
+  }
+  .digital-marketing .home-sec-07 .slick-slide img {
+    max-width: 65px;
+  }
+  .digital-marketing .home-sec-07 {
+    padding: 40px 0 40px;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-01 {
+    bottom: 0px;
+    max-width: 200px;
+    object-fit: contain;
+  }
+  .digital-marketing img.testi-img-02.rotating-img {
+    max-width: 100px;
+    object-fit: contain;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-02 {
+    bottom: 50px;
+  }
+
+  .digital-marketing .home-sec-07 .main-testi-box:after,
+  .digital-marketing .home-sec-07 .main-testi-box:before {
+    width: 38px;
+    height: 36px;
+    top: 60px;
+  }
+
+  .digital-marketing .section-06 .text h2, .digital-marketing .section-06 .text p {
+    text-align: center;
+}
+
+.section-02 .box .text {
+}
+
+.section-02 .box {
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-02 .box img {
+    min-width: 100%;
+    width: 100%;
+    max-width: 100%;
+}
+
+.section-02 .box .text {
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 33px;
+}
+
+.section-02 .box .text {}
+
+.section-02 .slider .slide-arrow {
+    bottom: -8px;
+    left: 50%;
+    right: auto;
+    transform: translateY(-50%);
+}
+
+.section-02 .slider .next-arrow {
+    left: 53%;
+}
+
+.section-02 .slider .prev-arrow {
+    left: 35%;
+}
+
+.section-02 .slider .customDotNumbers {
+    bottom: -20px;
+    right: 50%;
+    transform: translateY(-50%);
+}
+}
+@media only screen and (max-width: 575px) {
+  .digital-marketing .inner-title .heading p {
+    font-size: 13px;
+  }
+  .digital-marketing .inner-title .heading h1 {
+    font-size: 28px;
+  }
+  .digital-marketing .inner-title {
+    min-height: 400px;
+  }
+
+  .digital-marketing .web-sec-2 .text p {
+    font-size: 13px;
+    text-align: center;
+    margin: 0;
+  }
+  .digital-marketing .text.box-2 {
+    padding: 10px 5px 20px;
+  }
+  .digital-marketing .web-sec-2 .text h4 {
+    font-size: 19px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box h5 {
+    font-size: 12px;
+    margin-bottom: 5px;
+    line-height: 1.5em;
+  }
+
+  .digital-marketing .digital-sec-05 {
+    padding: 40px 0 50px;
+}
+
+  .digital-marketing .digital-sec-05 .text h3 br {
+    display: none;
+  }
+
+  .digital-marketing .digital-sec-05 .text h3 {
+    font-size: 20px;
+  }
+  .digital-marketing .digital-sec-05 .box img {
+    max-width: 50px;
+    object-fit: contain;
+  }
+  .digital-marketing .digital-sec-05 .main-box {
+    row-gap: 5px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box h5 {
+    font-size: 12px;
+    margin-bottom: 5px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box {
+    padding: 12px;
+    top: 45px;
+  }
+  .digital-marketing .digital-sec-05 .text h2 {
+    text-align: center;
+    font-size: 22px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box {
+    width: 170px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box p {
+    font-size: 11px;
+  }
+  .digital-marketing .digital-sec-05 .main-tabbing-content .main-box .box .content-box h6 {
+    font-size: 12px;
+    margin-bottom: 5px;
+  }
+
+  /* Testimonials */
+
+  .digital-marketing .home-sec-07 .text h2 {
+    text-align: center;
+    font-size: 22px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box p {
+    font-size: 13px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box:after,
+  .digital-marketing .home-sec-07 .main-testi-box:before {
+    width: 20px;
+    height: 26px;
+  }
+  .digital-marketing .home-sec-07 .main-testi-box {
+    padding: 20px 20px;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-01 {
+    max-width: 130px;
+  }
+  .digital-marketing img.testi-img-02.rotating-img {
+    max-width: 80px;
+    object-fit: contain;
+  }
+  .digital-marketing .home-sec-07 .two-imges-testi img.testi-img-02 {
+    bottom: 50px;
+  }
+  .digital-marketing .home-sec-07 {
+    padding: 40px 0 0;
+  }
+
+      .section-02 .slider .customDotNumbers {
+        bottom: -50px;
+        left: 0;
+        transform: translateY(0%);
+        width: 100%;
+        min-width: 100%;
+        text-align: center;
+    }
+
+    .digital-marketing .inner-title .heading h1 {
+    line-height: 35px;
+}
+
+.digital-marketing .inner-title .heading p {
+    line-height: 23px;
+}
+
+.digital-marketing .section-06 .text h2 {
+    font-size: 25px;
+}
+
+.digital-marketing .section-06 .text p {
+    font-size: 15px;
+    line-height: 26px;
+}
+
+.digital-marketing .section-06 .bulletMainBox .bulletScroll li {
+    padding-bottom: 50px;
+}
+
+.digital-marketing .digital-sec-05 .text h3 {
+    font-size: 25px;
+    text-align: center;
+}
+
+.section-02 .text h4 {
+    font-size: 22px;
+}
+
+section.section-02 {
+    padding-top: 20px;
+}
+
+.section-02 .box .text {
+    padding: 25px;
+    height: 600px;
+}
+
+.section-02 .slider .slide-arrow {
+    bottom: -40px;
+    transform: translate(0);
+}
+
+.section-02 .slider .prev-arrow {
+    left: 0;
+}
+
+.section-02 .slider .next-arrow {
+    left: auto;
+    right: 10px;
+}
+
+.digital-marketing .home-sec-07 {
+    padding-top: 100px;
+}
+
+}
